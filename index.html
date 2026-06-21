@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kanji Learning Portal Extended - Lesson 40 & 41</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 12mm 12mm;
+            background-color: #f7fafc;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: #2d3748;
+            margin: 0; padding: 0;
+            font-size: 9.5pt;
+            line-height: 1.4;
+        }
+        .web-container { width: 100%; }
+        .web-header {
+            margin: -12mm -12mm 15px -12mm;
+            padding: 20px 12mm;
+            background-color: #1a202c;
+            color: #ffffff;
+            border-bottom: 4px solid #3182ce;
+        }
+        .web-header .logo {
+            font-size: 15pt;
+            font-weight: 700;
+            color: #ebf8ff;
+            letter-spacing: 0.5px;
+        }
+        .web-header .tagline {
+            font-size: 9pt;
+            color: #a0aec0;
+            margin-top: 2px;
+        }
+        .dashboard-row {
+            display: table;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        .dashboard-cell {
+            display: table-cell;
+            width: 33.33%;
+            padding-right: 10px;
+        }
+        .dashboard-cell:last-child { padding-right: 0; }
+        .stat-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 10px 12px;
+        }
+        .stat-card .title {
+            font-size: 8pt;
+            text-transform: uppercase;
+            color: #718096;
+            font-weight: 600;
+        }
+        .stat-card .value {
+            font-size: 14pt;
+            font-weight: 700;
+            color: #2b6cb0;
+            margin-top: 2px;
+        }
+        .section-title {
+            font-size: 12pt;
+            color: #1a202c;
+            border-left: 4px solid #3182ce;
+            padding-left: 8px;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            font-weight: 700;
+            page-break-after: avoid;
+        }
+        .kanji-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 20px;
+        }
+        .kanji-table th {
+            background-color: #2d3748;
+            color: #ffffff;
+            font-weight: 600;
+            padding: 8px 10px;
+            font-size: 9pt;
+            text-align: left;
+        }
+        .kanji-table td {
+            padding: 10px;
+            border-bottom: 1px solid #edf2f7;
+            vertical-align: top;
+        }
+        .kanji-table tr:nth-child(even) td { background-color: #f7fafc; }
+        .kanji-main-cell {
+            text-align: center;
+            vertical-align: middle !important;
+            width: 12%;
+            border-right: 1px solid #edf2f7;
+        }
+        .kanji-char {
+            font-size: 24pt;
+            font-weight: bold;
+            color: #1a202c;
+        }
+        .badge {
+            display: inline-block;
+            padding: 1px 5px;
+            font-size: 7.5pt;
+            font-weight: 600;
+            border-radius: 3px;
+            margin-right: 4px;
+        }
+        .badge-on { background-color: #eebfbf; color: #9b2c2c; }
+        .badge-kun { background-color: #c6f6d5; color: #22543d; }
+        .vocab-table { width: 100%; border-collapse: collapse; }
+        .vocab-table td { padding: 1px 2px !important; border: none !important; background-color: transparent !important; }
+        .vocab-jp { font-weight: 600; color: #2b6cb0; width: 45%; }
+        .vocab-id { color: #4a5568; }
+        .web-footer {
+            margin-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 10px;
+            text-align: center;
+            font-size: 8pt;
+            color: #a0aec0;
+        }
+    </style>
+</head>
+<body>
+<div class="web-container">
+    <div class="web-header">
+        <div class="logo">KANJI PORTAL PORTABLE (EXTENDED)</div>
+        <div class="tagline">Pembaruan Komprehensif Seluruh Karakter Baru Mandiri &bull; Kursus Dasar Jilid 2</div>
+    </div>
+
+    <div class="dashboard-row">
+        <div class="dashboard-cell">
+            <div class="stat-card">
+                <div class="title">Total Kanji</div>
+                <div class="value">21 Karakter</div>
+            </div>
+        </div>
+        <div class="dashboard-cell">
+            <div class="stat-card">
+                <div class="title">Cakupan Unit</div>
+                <div class="value">Bab 40 &amp; 41 Lengkap</div>
+            </div>
+        </div>
+        <div class="dashboard-cell">
+            <div class="stat-card">
+                <div class="title">Kategori Materi</div>
+                <div class="value">Ekonomi, Keuangan &amp; Politik</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-title">DATABASE KANJI UTAMA (21 KARAKTER BERDASARKAN BUKU TEKS)</div>
+    <table class="kanji-table">
+        <thead>
+            <tr>
+                <th style="text-align:center;">Kanji</th>
+                <th>Cara Baca (Yomi)</th>
+                <th>Arti Kontekstual</th>
+                <th>Contoh Kosakata Komposit (Jukugo)</th>
+            </tr>
+        </thead>
+        <tbody>
+
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">済</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>セイ (SEI), ザイ (ZAI)</div>
+                    <div><span class="badge badge-kun">KUN</span>す・む (su-mu), す・ます (su-masu)</div>
+                </td>
+                <td><strong>Selesai, rampung, mengatasi, meringankan.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>経済 (keizai)</td><td class='vocab-id'>: Ekonomi</td></tr><tr><td class='vocab-jp'>返済 (hensai)</td><td class='vocab-id'>: Pengembalian utang</td></tr><tr><td class='vocab-jp'>済む (sumu)</td><td class='vocab-id'>: Selesai / Rampung</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">売</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>バイ (BAI)</div>
+                    <div><span class="badge badge-kun">KUN</span>う・る (u-ru), う・れる (u-reru)</div>
+                </td>
+                <td><strong>Menjual.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>売買 (baibai)</td><td class='vocab-id'>: Jual beli / Perdagangan</td></tr><tr><td class='vocab-jp'>売り上げ (uriage)</td><td class='vocab-id'>: Omset / Hasil penjualan</td></tr><tr><td class='vocab-jp'>発売 (hatsubai)</td><td class='vocab-id'>: Peluncuran produk</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">買</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>バイ (BAI)</div>
+                    <div><span class="badge badge-kun">KUN</span>か・う (ka-u)</div>
+                </td>
+                <td><strong>Membeli.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>買収 (baishuu)</td><td class='vocab-id'>: Akuisisi / Pembelian perusahaan</td></tr><tr><td class='vocab-jp'>買い物 (kaimono)</td><td class='vocab-id'>: Berbelanja</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">税</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>ゼイ (ZEI)</div>
+                    <div><span class="badge badge-kun">KUN</span>ー</div>
+                </td>
+                <td><strong>Pajak, bea.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>税金 (zeikin)</td><td class='vocab-id'>: Uang pajak</td></tr><tr><td class='vocab-jp'>消費税 (shouhizei)</td><td class='vocab-id'>: Pajak konsumsi (PPN)</td></tr><tr><td class='vocab-jp'>課税 (kazei)</td><td class='vocab-id'>: Pemajakan</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">価</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>カ (KA)</div>
+                    <div><span class="badge badge-kun">KUN</span>あたい (atai)</div>
+                </td>
+                <td><strong>Harga, nilai, harga diri.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>価格 (kakaku)</td><td class='vocab-id'>: Harga resmi</td></tr><tr><td class='vocab-jp'>物価 (bukka)</td><td class='vocab-id'>: Harga barang (biaya hidup)</td></tr><tr><td class='vocab-jp'>評価 (hyouka)</td><td class='vocab-id'>: Evaluasi / Penilaian</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">額</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>ガク (GAKU)</div>
+                    <div><span class="badge badge-kun">KUN</span>ひたい (hitai)</div>
+                </td>
+                <td><strong>Jumlah (uang), dahi, bingkai.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>金額 (kingaku)</td><td class='vocab-id'>: Jumlah uang</td></tr><tr><td class='vocab-jp'>総額 (sougaku)</td><td class='vocab-id'>: Jumlah total</td></tr><tr><td class='vocab-jp'>額 (hitai)</td><td class='vocab-id'>: Dahi</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">貿</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>ボウ (BOU)</div>
+                    <div><span class="badge badge-kun">KUN</span>ー</div>
+                </td>
+                <td><strong>Perdagangan, pertukaran.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>貿易 (boueki)</td><td class='vocab-id'>: Perdagangan internasional</td></tr><tr><td class='vocab-jp'>貿易風 (bouekifu)</td><td class='vocab-id'>: Angin pasat</td></tr><tr><td class='vocab-jp'>密貿易 (mitsuboueki)</td><td class='vocab-id'>: Perdagangan ilegal</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">易</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>エキ (EKI), イ (I)</div>
+                    <div><span class="badge badge-kun">KUN</span>やさ・しい (yasa-shii)</div>
+                </td>
+                <td><strong>Mudah, bertukar, berganti.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>貿易 (boueki)</td><td class='vocab-id'>: Perdagangan</td></tr><tr><td class='vocab-jp'>容易な (youi na)</td><td class='vocab-id'>: Mudah / Gampang</td></tr><tr><td class='vocab-jp'>平易な (heii na)</td><td class='vocab-id'>: Sederhana / Mudah dipahami</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">費</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>ヒ (HI)</div>
+                    <div><span class="badge badge-kun">KUN</span>つい・やす (tsui-yasu)</div>
+                </td>
+                <td><strong>Biaya, pengeluaran, menghabiskan.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>費用 (hiyou)</td><td class='vocab-id'>: Biaya / Ongkos</td></tr><tr><td class='vocab-jp'>消費 (shouhi)</td><td class='vocab-id'>: Konsumsi</td></tr><tr><td class='vocab-jp'>会費 (kaihi)</td><td class='vocab-id'>: Iuran keanggotaan</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">賃</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>チン (CHIN)</div>
+                    <div><span class="badge badge-kun">KUN</span>ー</div>
+                </td>
+                <td><strong>Upah, sewa, ongkos, tarif.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>家賃 (yachin)</td><td class='vocab-id'>: Sewa rumah / kos</td></tr><tr><td class='vocab-jp'>運賃 (unchin)</td><td class='vocab-id'>: Tarif angkutan / ongkos kirim</td></tr><tr><td class='vocab-jp'>賃金 (chingin)</td><td class='vocab-id'>: Upah / Gaji kerja</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">資</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>シ (SHI)</div>
+                    <div><span class="badge badge-kun">KUN</span>ー</div>
+                </td>
+                <td><strong>Modal, sumber daya, bahan, dana.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>資本 (shihon)</td><td class='vocab-id'>: Modal / Kapital</td></tr><tr><td class='vocab-jp'>資料 (shiryou)</td><td class='vocab-id'>: Dokumen / Data / Bahan</td></tr><tr><td class='vocab-jp'>資源 (shigen)</td><td class='vocab-id'>: Sumber daya alam</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">産</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>サン (SAN)</div>
+                    <div><span class="badge badge-kun">KUN</span>う・む (u-mu), う・まれる (u-mareru)</div>
+                </td>
+                <td><strong>Memroduksi, melahirkan, hasil bumi, aset.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>生産 (seisan)</td><td class='vocab-id'>: Produksi</td></tr><tr><td class='vocab-jp'>産業 (sangyou)</td><td class='vocab-id'>: Industri</td></tr><tr><td class='vocab-jp'>財産 (zaisan)</td><td class='vocab-id'>: Harta kekayaan / Aset</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">政</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>セイ (SEI), ショウ (SHOU)</div>
+                    <div><span class="badge badge-kun">KUN</span>まつりごと (matsurigoto)</div>
+                </td>
+                <td><strong>Politik, pemerintahan, urusan negara.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>政治 (seiji)</td><td class='vocab-id'>: Politik</td></tr><tr><td class='vocab-jp'>政府 (seifu)</td><td class='vocab-id'>: Pemerintah</td></tr><tr><td class='vocab-jp'>政党 (seitou)</td><td class='vocab-id'>: Partai politik</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">治</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>ジ (JI), チ (CHI)</div>
+                    <div><span class="badge badge-kun">KUN</span>なお・る, なお・す, おさ・まる</div>
+                </td>
+                <td><strong>Memerintah, menyembuhkan, meredakan, mengelola.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>自治 (jichi)</td><td class='vocab-id'>: Otonomi daerah</td></tr><tr><td class='vocab-jp'>治療 (chiryou)</td><td class='vocab-id'>: Pengobatan / Terapi</td></tr><tr><td class='vocab-jp'>治る (naoru)</td><td class='vocab-id'>: Sembuh (penyakit)</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">経</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>ケイ (KEI), キョウ (KYOU)</div>
+                    <div><span class="badge badge-kun">KUN</span>へ・る (he-ru)</div>
+                </td>
+                <td><strong>Melalui, berlalunya waktu, mengelola, sutra.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>経営 (keiei)</td><td class='vocab-id'>: Manajemen / Pengelolaan bisnis</td></tr><tr><td class='vocab-jp'>経験 (keiken)</td><td class='vocab-id'>: Pengalaman</td></tr><tr><td class='vocab-jp'>経由 (keiyu)</td><td class='vocab-id'>: Melalui / Via</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">険</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>ケン (KEN)</div>
+                    <div><span class="badge badge-kun">KUN</span>けわ・しい (kewa-shii)</div>
+                </td>
+                <td><strong>Curam, berbahaya, berisiko, benteng.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>危険 (kiken)</td><td class='vocab-id'>: Bahaya</td></tr><tr><td class='vocab-jp'>険しい山 (kewashii yama)</td><td class='vocab-id'>: Gunung yang curam</td></tr><tr><td class='vocab-jp'>保険 (hoken)</td><td class='vocab-id'>: Asuransi</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">財</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>ザイ (ZAI), サイ (SAI)</div>
+                    <div><span class="badge badge-kun">KUN</span>ー</div>
+                </td>
+                <td><strong>Harta, kekayaan, keuangan, aset.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>財産 (zaisan)</td><td class='vocab-id'>: Harta kekayaan / Aset pribadi</td></tr><tr><td class='vocab-jp'>財布 (saifu)</td><td class='vocab-id'>: Dompet</td></tr><tr><td class='vocab-jp'>財政 (zaisei)</td><td class='vocab-id'>: Keuangan negara / Finansial</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">制</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>セイ (SEI)</div>
+                    <div><span class="badge badge-kun">KUN</span>ー</div>
+                </td>
+                <td><strong>Sistem, aturan, hukum, pembuatan.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>制度 (seido)</td><td class='vocab-id'>: Sistem / Institusi</td></tr><tr><td class='vocab-jp'>制限 (seigen)</td><td class='vocab-id'>: Pembatasan / Batasan</td></tr><tr><td class='vocab-jp'>体制 (taisei)</td><td class='vocab-id'>: Struktur / Rezim</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">機</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>キ (KI)</div>
+                    <div><span class="badge badge-kun">KUN</span>はた (hata)</div>
+                </td>
+                <td><strong>Mesin, peluang, kesempatan, fungsi.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>機械 (kikai)</td><td class='vocab-id'>: Mesin</td></tr><tr><td class='vocab-jp'>飛行機 (hikouki)</td><td class='vocab-id'>: Pesawat terbang</td></tr><tr><td class='vocab-jp'>機会 (kikai)</td><td class='vocab-id'>: Kesempatan / Peluang</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">党</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>トウ (TOU)</div>
+                    <div><span class="badge badge-kun">KUN</span>ー</div>
+                </td>
+                <td><strong>Partai politik, faksi, kelompok.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>政党 (seitou)</td><td class='vocab-id'>: Partai politik</td></tr><tr><td class='vocab-jp'>与党 (yotou)</td><td class='vocab-id'>: Partai penguasa</td></tr><tr><td class='vocab-jp'>野党 (yatou)</td><td class='vocab-id'>: Partai oposisi</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+            <tr>
+                <td class="kanji-main-cell"><div class="kanji-char">率</div></td>
+                <td>
+                    <div style="margin-bottom:4px;"><span class="badge badge-on">ON</span>リツ (RITSU), ソツ (SOTSU)</div>
+                    <div><span class="badge badge-kun">KUN</span>ひき・いる (hiki-iru)</div>
+                </td>
+                <td><strong>Rasio, tarif, memimpin, terang-terangan.</strong></td>
+                <td>
+                    <table class="vocab-table">
+                        <tr><td class='vocab-jp'>法律 (houritsu)</td><td class='vocab-id'>: Undang-undang / Hukum</td></tr><tr><td class='vocab-jp'>確率 (kakuritsu)</td><td class='vocab-id'>: Probabilitas</td></tr><tr><td class='vocab-jp'>効率 (kouritsu)</td><td class='vocab-id'>: Efisiensi</td></tr>
+                    </table>
+                </td>
+            </tr>
+    
+        </tbody>
+    </table>
+    <div class="web-footer">
+        Kanji Portal Extended System v1.1 &bull; Diperbarui secara otomatis sesuai dengan tambahan lembar materi terbaru.
+    </div>
+</div>
+</body>
+</html>
